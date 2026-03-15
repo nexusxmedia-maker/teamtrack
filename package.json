@@ -1,0 +1,8 @@
+{
+  "name": "teamtrack",
+  "version": "1.0.0",
+  "description": "TeamTrack video production tracker",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.3"
+  }
+}
